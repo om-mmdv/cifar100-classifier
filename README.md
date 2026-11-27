@@ -1,4 +1,4 @@
-# CIFAR-100 Classifier
+﻿# CIFAR-100 Classifier
 
 **Live demo:** https://cifar100-classifier-j.streamlit.app/
 
